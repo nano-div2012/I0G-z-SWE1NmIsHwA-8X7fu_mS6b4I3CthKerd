@@ -1,6 +1,12 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "SADAP",
+  "packageName": "com.web2apk.sadap6ytw",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "audio",
+    "wake_lock"
+  ]
 }
